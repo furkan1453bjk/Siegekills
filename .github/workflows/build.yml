@@ -20,10 +20,13 @@ jobs:
           cache: 'maven'
 
       - name: Build plugin
-        run: mvn -B clean package
+        run: |
+          POM=$(find . -name "pom.xml" | head -n 1)
+          echo "Gefundene pom.xml: $POM"
+          mvn -B -f "$POM" clean package
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: SiegeKills-JAR
-          path: target/SiegeKills.jar
+          path: "**/target/SiegeKills.jar"
