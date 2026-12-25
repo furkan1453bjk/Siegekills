@@ -1,0 +1,29 @@
+war:
+  duration-hours: 24
+  attacker-points-per-kill: 250
+  defender-points-per-kill: 300
+  attacker-points-to-win: 40000
+  defender-points-to-win: 25000
+  # Erobert der Verteidiger bei einem Sieg den Angreifer?
+  defender-conquers: true
+  conquered-days: 7
+  # PvP zwischen Kriegsgegnern auch in Towns ohne PvP
+  force-pvp: true
+
+chests:
+  restock-minutes: 10
+  # true = Heal/Speed/Strength 2 nicht braubar, TNT-Minecarts nicht craftbar
+  only-from-chests: false
+  # Stueckzahl pro Chest (27 Slots)
+  amounts:
+    heal: 27
+    speed: 9
+    strength: 9
+    tntminecart: 9
+    xp: 128
+    rails: 64
+    cobblestone: 64
+
+tnt-minecart:
+  # Nur UEBER dieser Hoehe platzierbar (also ab Y 151), rollt danach aber bis Y 0 weiter
+  min-y: 150
